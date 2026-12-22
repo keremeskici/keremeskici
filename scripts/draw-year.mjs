@@ -87,5 +87,5 @@ if (process.env.GITHUB_TOKEN && !process.env.OFFLINE) {
 const days = JSON.parse(readFileSync(cache));
 const milestones = read("data/milestones.json");
 for (const [name, colors] of Object.entries(themes)) {
-  writeFileSync(new URL(`art/year-${name}.svg`, root), draw(days, milestones, colors));
+  writeFileSync(new URL(`art/street-${name}.svg`, root), draw(days, milestones, colors));
 }

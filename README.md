@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/year-dark.svg">
-  <img alt="Kerem Eskici. My last 12 months of GitHub contributions drawn as a street of towers. The tallest are from the weekend I built Genie, which placed 2nd at ETHGlobal Cannes. Other clusters are the Chainlink and Tempo hackathons, the TUM Blockchain Hackathon and the club's platforms." src="art/year-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="art/street-dark.svg">
+  <img alt="Kerem Eskici. My last 12 months of GitHub contributions drawn as a street of towers. The tallest are from the weekend I built Genie, which placed 2nd at ETHGlobal Cannes. Other clusters are the Chainlink and Tempo hackathons, the TUM Blockchain Hackathon and the club's platforms." src="art/street-light.svg" width="100%">
 </picture>
 
 Hi, I'm Kerem. I study computer science at LMU Munich and lead IT at [TUM Blockchain Club](https://www.tum-blockchain.com). I like building finance apps you can just talk to, and most of them start at a hackathon. In the picture, every tower is a day of commits.
