@@ -1,0 +1,9 @@
+[
+  { "from": "2026-02-21", "to": "2026-03-08", "kind": "hackathon", "title": "Swarm Oracle", "note": "Chainlink hackathon" },
+  { "from": "2026-03-17", "to": "2026-03-22", "kind": "hackathon", "title": "AI accountant", "note": "Tempo hackathon" },
+  { "from": "2026-04-03", "to": "2026-04-05", "kind": "prize", "title": "Genie", "note": "2nd place at ETHGlobal Cannes" },
+  { "from": "2026-05-09", "to": "2026-05-10", "kind": "hackathon" },
+  { "from": "2026-06-18", "to": "2026-06-20", "kind": "hackathon" },
+  { "from": "2026-09-04", "to": "2026-11-04", "kind": "club", "title": "TUM Blockchain Hackathon", "note": "I ran it and co-built the site" },
+  { "from": "2026-11-26", "to": "2027-03-31", "kind": "club", "title": "Club platforms", "note": "as Head of IT" }
+]
