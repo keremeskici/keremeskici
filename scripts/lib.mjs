@@ -43,18 +43,5 @@ export function projection({ x, y, u, v }) {
     return `<g${o}>${h ? poly(front, mix(color, "#000000", 0.17)) + poly(left, mix(color, "#000000", 0.38)) : ""}${poly(top, color)}</g>`;
   }
 
-  // Same block, but it grows out of the ground when the picture loads.
-  function growing(a, b, w, d, h, color, delay) {
-    const f0 = at(a, b + d), l0 = at(a, b);
-    const s = ` style="animation-delay:${Math.round(delay)}ms"`;
-    const wall = (o, e, len, fill) =>
-      `<g transform="matrix(${r(e[0] * len)} ${r(e[1] * len)} 0 1 ${r(o[0])} ${r(o[1])})"><rect class="w"${s} y="${r(-h)}" width="1" height="${r(h)}" fill="${fill}"/></g>`;
-    const top = [at(a, b, h), at(a + w, b, h), at(a + w, b + d, h), at(a, b + d, h)];
-    return (
-      wall(f0, u, w, mix(color, "#000000", 0.17)) +
-      wall(l0, v, d, mix(color, "#000000", 0.38)) +
-      poly(top, color, ` class="t" style="--h:${r(h)}px;animation-delay:${Math.round(delay)}ms"`)
-    );
-  }
-  return { at, poly, block, growing };
+  return { at, poly, block };
 }

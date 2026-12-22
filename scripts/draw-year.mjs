@@ -41,9 +41,7 @@ function draw(days, milestones, c) {
   const blocks = dates
     .map((d) => ({ d, n: days[d], c: cell(d) }))
     .sort((a, b) => b.c[0] - a.c[0] || a.c[1] - b.c[1])
-    .map(({ d, n, c: [w, day] }) =>
-      n ? p.growing(w + 0.08, day + 0.08, 0.84, 0.84, height(n), c[kindOf(d)], 150 + w * 22)
-        : p.block(w + 0.08, day + 0.08, 0.84, 0.84, 0, c.ground));
+    .map(({ d, n, c: [w, day] }) => p.block(w + 0.08, day + 0.08, 0.84, 0.84, height(n), n ? c[kindOf(d)] : c.ground));
 
   // Labels hang below the street. Text sits right of its line, or left of it
   // when it would run off the page. Each side is stacked so no line crosses text.
@@ -75,11 +73,6 @@ function draw(days, milestones, c) {
   });
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" fill="none"><title>Kerem Eskici</title>
-<style>
-.w{animation:g .7s cubic-bezier(.2,.8,.3,1) backwards}.t{animation:l .7s cubic-bezier(.2,.8,.3,1) backwards}
-@keyframes g{from{transform:scaleY(0)}}@keyframes l{from{transform:translateY(var(--h))}}
-@media (prefers-reduced-motion:reduce){.w,.t{animation:none}}
-</style>
 ${text("Kerem Eskici", 28, 112, 128, c.ink, "display", -12)}
 ${blocks.join("\n")}
 ${labels.join("\n")}
